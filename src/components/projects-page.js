@@ -53,6 +53,17 @@ export function ProjectsPage() {
                            {project.status}
                         </span>
                      </div>
+                     {project.image && (
+                        <div className="relative mt-4 h-40 overflow-hidden rounded-xl border border-border bg-background">
+                           <img
+                              src={project.image}
+                              alt={`${project.name} preview`}
+                              loading="lazy"
+                              decoding="async"
+                              className="h-full w-full object-cover"
+                           />
+                        </div>
+                     )}
                      <h3 className="mt-4 text-2xl font-semibold tracking-tight transition-colors group-hover:text-ember">
                         {project.name}
                      </h3>

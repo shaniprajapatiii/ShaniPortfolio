@@ -7,7 +7,7 @@ export const metadata = {
       "Get in touch with Shani Prajapati — open for internships, collaboration, open source and research.",
    openGraph: {
       title: "Contact — Shani Prajapati",
-      description: "Open for internships and collaboration.",
+      description: "Open for job, internships and collaboration.",
    },
 };
 

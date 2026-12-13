@@ -45,7 +45,7 @@ export const PROJECTS = [
       href: "https://studysphere-x.vercel.app",
       repo: "https://github.com/shaniprajapatiii/StudySphere",
       image:
-         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1776704969/Screenshot_2026-04-20_223800_d0ycq8.png",
+         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1797182263/Screenshot_2026-12-13_224709_ifyh4x.png",
    },
    {
       slug: "SUMMATION",
@@ -68,6 +68,8 @@ export const PROJECTS = [
       featured: true,
       href: "https://summation-blog.vercel.app",
       repo: "https://github.com/shaniprajapatiii/shani-blogs",
+      image:
+         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1797182360/Screenshot_2026-12-13_224851_xt8eha.png",
    },
    {
       slug: "pletto",
@@ -93,6 +95,8 @@ export const PROJECTS = [
       featured: true,
       href: "https://pletto.vercel.app",
       repo: "https://github.com/shaniprajapatiii/PLETTO",
+      // image:
+      //    "https://res.cloudinary.com/dwagwbnhm/image/upload/v1797182457/Screenshot_2026-12-13_225046_wobi8j.png",
    },
    {
       slug: "portfolio",
@@ -107,6 +111,8 @@ export const PROJECTS = [
       featured: false,
       href: "https://shaniprajapati.vercel.app",
       repo: "https://github.com/shaniprajapatiii/ShaniPortfolio",
+      image:
+         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1797182530/Screenshot_2026-12-13_225154_znhji3.png",
    },
    {
       slug: "clover",
@@ -121,8 +127,8 @@ export const PROJECTS = [
       featured: false,
       href: "https://cloverleaf-two.vercel.app",
       repo: "https://github.com/shaniprajapatiii/CLOVER",
-      image:
-         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1775894804/Screenshot_2026-04-11_133555_z3c0fx.png",
+      // image:
+      //    "https://res.cloudinary.com/dwagwbnhm/image/upload/v1775894804/Screenshot_2026-04-11_133555_z3c0fx.png",
    },
    {
       slug: "datashield",
@@ -137,8 +143,8 @@ export const PROJECTS = [
       featured: false,
       href: "https://github.com/shaniprajapatiii/DATA-SHIELD",
       repo: "https://github.com/shaniprajapatiii/DATA-SHIELD",
-      image:
-         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1775894698/Screenshot_392_wn0k4y.png",
+      // image:
+      //    "https://res.cloudinary.com/dwagwbnhm/image/upload/v1775894698/Screenshot_392_wn0k4y.png",
    },
    {
       slug: "Tic Tac Toe",
@@ -153,6 +159,8 @@ export const PROJECTS = [
       featured: false,
       href: "https://tictactoe-e.netlify.app",
       repo: "https://github.com/shaniprajapatiii/tic-tac-toe",
+      image:
+         "https://res.cloudinary.com/dwagwbnhm/image/upload/v1797182681/Screenshot_2026-12-13_225416_g1fy2r.png",
    },
 ];
 
