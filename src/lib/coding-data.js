@@ -29,8 +29,7 @@ const parseGithubContributions = (html) => {
     (match) => match[0],
   );
 
-  const cells = cellTags
-    .map((tag) => ({
+  const cells = cellTags.map((tag) => ({
       date: tag.match(/data-date="([^"]+)"/)?.[1],
       id: tag.match(/\bid="([^"]+)"/)?.[1],
       level: tag.match(/data-level="([^"]+)"/)?.[1],

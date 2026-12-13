@@ -1,6 +1,6 @@
 export const SITE = {
    name: "Shani Prajapati",
-   role: "Full Stack Developer | Competitive Programmer | Product Builder",
+   role: "Full Stack Developer | Competitive Programmer",
    email: "shaniprajapati630@gmail.com",
    location: "Greater Noida, India",
    resumeUrl: "/SHANI-PRAJAPATI.pdf",
@@ -48,6 +48,28 @@ export const PROJECTS = [
          "https://res.cloudinary.com/dwagwbnhm/image/upload/v1776704969/Screenshot_2026-04-20_223800_d0ycq8.png",
    },
    {
+      slug: "SUMMATION",
+      name: "SUMMATION - Technical Blogging Platform",
+      tagline:
+         "A full-stack publishing platform for technical articles, creator analytics, and community discussions",
+      description:
+         "SUMMATION as a complete publication platform with Markdown authoring, searchable article discovery, likes, bookmarks, comments, creator dashboards, Google OAuth, and role-based administrator moderation.",
+      category: "Full-Stack",
+      status: "Ongoing",
+      stack: [
+         "Next.js",
+         "React",
+         "TypeScript",
+         "Tailwind CSS",
+         "MongoDB",
+         "Prisma",
+         "Google OAuth",
+      ],
+      featured: true,
+      href: "https://summation-blog.vercel.app",
+      repo: "https://github.com/shaniprajapatiii/shani-blogs",
+   },
+   {
       slug: "pletto",
       name: "PLETTO — A Distributed Real-Time Collaboration Platform",
       tagline:
@@ -73,6 +95,20 @@ export const PROJECTS = [
       repo: "https://github.com/shaniprajapatiii/PLETTO",
    },
    {
+      slug: "portfolio",
+      name: "Portfolio Website",
+      tagline:
+         "Dynamic, responsive portfolio with an admin panel for real-time content management",
+      description:
+         "Portfolio website with multiple sections, separate pages and a blog, built with Next.js, JavaScript and Tailwind CSS.",
+      category: "Web",
+      status: "Ongoing",
+      stack: ["Next.js", "JavaScript", "Tailwind CSS"],
+      featured: false,
+      href: "https://shaniprajapati.vercel.app",
+      repo: "https://github.com/shaniprajapatiii/ShaniPortfolio",
+   },
+   {
       slug: "clover",
       name: "Clover - AI-Powered Parametric Insurance Platform",
       tagline:
@@ -82,7 +118,7 @@ export const PROJECTS = [
       category: "Full-Stack",
       status: "Ongoing",
       stack: ["React", "Express.js", "MongoDB", "Node.js", "Tailwind CSS"],
-      featured: true,
+      featured: false,
       href: "https://cloverleaf-two.vercel.app",
       repo: "https://github.com/shaniprajapatiii/CLOVER",
       image:
@@ -105,20 +141,6 @@ export const PROJECTS = [
          "https://res.cloudinary.com/dwagwbnhm/image/upload/v1775894698/Screenshot_392_wn0k4y.png",
    },
    {
-      slug: "portfolio",
-      name: "Portfolio Website",
-      tagline:
-         "Dynamic, responsive portfolio with an admin panel for real-time content management",
-      description:
-         "Portfolio website with multiple sections, separate pages and a blog, built with Next.js, JavaScript and Tailwind CSS.",
-      category: "Web",
-      status: "Ongoing",
-      stack: ["Next.js", "JavaScript", "Tailwind CSS"],
-      featured: false,
-      href: "https://shaniprajapati.vercel.app",
-      repo: "https://github.com/shaniprajapatiii/ShaniPortfolio",
-   },
-   {
       slug: "Tic Tac Toe",
       name: "Tic Tac Toe Game",
       tagline:
@@ -138,7 +160,7 @@ export const FOCUS = [
    "Data Structures & Algorithms",
    "System Design",
    "Machine Learning",
-   "Browser Internals",
+   "AI & Deep Learning",
 ];
 
 export const TIMELINE = [

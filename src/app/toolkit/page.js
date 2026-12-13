@@ -13,46 +13,88 @@ export const metadata = {
 
 const TOOL_CATEGORIES = [
    {
-      title: "Core technologies",
+      title: "Languages & foundations",
       description:
-         "The languages, frameworks, and platforms I use daily to build products and prototypes.",
+         "Programming languages and web fundamentals I use across coursework, problem-solving, and projects.",
       icon: <Code2 className="h-5 w-5" />,
       items: [
+         "Java",
+         "JavaScript",
          "TypeScript",
+         "Python",
+         "HTML",
+         "CSS",
+         "Data Structures & Algorithms",
+      ],
+   },
+   {
+      title: "Frontend development",
+      description:
+         "Tools I use to build responsive interfaces and interactive web experiences.",
+      icon: <Code2 className="h-5 w-5" />,
+      items: [
          "React",
          "Next.js",
+         "Tailwind CSS",
+         "Responsive UI",
+      ],
+   },
+   {
+      title: "Backend & real-time systems",
+      description:
+         "Backend frameworks, databases, and real-time technologies used in my full-stack projects.",
+      icon: <Database className="h-5 w-5" />,
+      items: [
          "Node.js",
          "Express.js",
-         "Tailwind CSS",
+         "MongoDB",
+         "MYSQL",
+         "PostgreSQL",
+         "Redis",
+         "Prisma",
+         "REST APIs",
+         "WebSockets",
+         "Yjs",
       ],
    },
    {
-      title: "Backend & data",
+      title: "AI, integrations & auth",
       description:
-         "Tools for APIs, databases, data workflows, and server-side reliability.",
-      icon: <Database className="h-5 w-5" />,
-      items: ["PostgreSQL", "MongoDB", "Redis", "Prisma", "REST APIs", "GraphQL"],
-   },
-   {
-      title: "AI & automation",
-      description:
-         "AI-focused tooling for prototyping models, building data workflows, and automating tasks.",
+         "Applied AI and service integrations explored through learning, privacy, and full-stack applications.",
       icon: <Sparkles className="h-5 w-5" />,
       items: [
-         "Python",
-         "PyTorch",
-         "LangChain",
-         "OpenAI",
+         "OpenAI API",
+         "Computer Vision",
          "NLP",
-         "Automation Scripts",
+         "Google OAuth",
+         "JWT",
       ],
    },
    {
-      title: "Developer workflow",
+      title: "Machine learning & deep learning",
       description:
-         "The tools and practices that keep my work fast, reliable, and easy to iterate on.",
+         "Core concepts I’m studying and exploring through coursework and AI-focused projects.",
+      icon: <Sparkles className="h-5 w-5" />,
+      items: [
+         "Supervised & Unsupervised Learning",
+         "Regression & Classification",
+         "Data Preprocessing",
+         "Model Training & Evaluation",
+         "Neural Networks",
+         "Backpropagation",
+         "CNNs",
+         "RNNs & LSTMs",
+         "Transformers & Attention",
+         "NLP",
+         "LLMs & Prompt Engineering",
+      ],
+   },
+   {
+      title: "Tools & shipping",
+      description:
+         "The development and deployment tools I use to build, collaborate, and publish projects.",
       icon: <Cpu className="h-5 w-5" />,
-      items: ["Git", "GitHub", "Docker", "VS Code", "Jest", "Postman"],
+      items: ["Git", "GitHub", "Docker", "AWS", "Cloudinary", "VS Code", "Postman"],
    },
 ];
 
@@ -61,8 +103,8 @@ export default function ToolkitPage() {
       <PageShell>
          <PageHeader
             eyebrow="/ toolkit"
-            title="My toolkit for building modern software."
-            description="A snapshot of the technologies and tools I rely on to ship full-stack apps, collaborate effectively, and keep growing as an engineer."
+            title="Building my software engineering toolkit."
+            description="As a fourth-year student aspiring to become a software engineer, I’m strengthening computer science fundamentals while applying them in full-stack, real-time, and AI-powered projects."
          />
 
          <div className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
@@ -70,37 +112,37 @@ export default function ToolkitPage() {
                <section className="bento-card p-8">
                   <h2 className="text-2xl font-semibold">What I use most</h2>
                   <p className="mt-4 text-muted-foreground">
-                     My toolkit is centered around strong fundamentals, modern web
-                     architecture, and the ability to move quickly. I choose tools that
-                     help me build clean user experiences, reliable backend services,
-                     and scalable engineering workflows.
+                     My experience comes from combining coursework and consistent
+                     problem-solving with hands-on projects. I focus on understanding
+                     how the frontend, backend, and data layer fit together, while
+                     learning to make thoughtful engineering trade-offs.
                   </p>
                   <div className="mt-6 space-y-4">
                      <div>
                         <div className="font-mono text-xs uppercase tracking-[0.2em] text-ember">
-                           Front-end
+                           Web development
                         </div>
                         <p className="mt-2 text-muted-foreground">
-                           I build interactive web experiences with component-driven UIs,
-                           server rendering, and polished styling.
+                           I use React and Next.js to create responsive interfaces and
+                           connect them to full-stack application features.
                         </p>
                      </div>
                      <div>
                         <div className="font-mono text-xs uppercase tracking-[0.2em] text-ember">
-                           Back-end
+                           Backend & data
                         </div>
                         <p className="mt-2 text-muted-foreground">
-                           I design APIs and data services that are easy to reason about,
-                           test, and scale with real usage.
+                           My projects have given me practical experience with APIs,
+                           authentication, databases, and real-time communication.
                         </p>
                      </div>
                      <div>
                         <div className="font-mono text-xs uppercase tracking-[0.2em] text-ember">
-                           Learning
+                           Growing as an engineer
                         </div>
                         <p className="mt-2 text-muted-foreground">
-                           I stay curious with system design patterns, machine learning
-                           concepts, and practical tools that make projects better.
+                           I’m continuing to deepen my DSA, system design, and AI/ML
+                           knowledge through study and practical experimentation.
                         </p>
                      </div>
                   </div>
@@ -111,18 +153,19 @@ export default function ToolkitPage() {
                      Quick snapshot
                   </div>
                   <h3 className="mt-3 text-3xl font-semibold">
-                     Effective, opinionated, practical.
+                     Learning by building.
                   </h3>
                   <p className="mt-4 text-muted-foreground">
-                     These are the frameworks and workflows I return to when I want to
-                     build something that feels complete and maintainable.
+                     I’m developing a broad foundation by applying what I learn to
+                     complete projects, then improving them through feedback and
+                     iteration.
                   </p>
                   <div className="mt-6 grid gap-3 sm:grid-cols-2">
                      {[
-                        "Component-driven UIs",
-                        "API-first services",
-                        "Developer automation",
-                        "Data-informed decisions",
+                        "Full-stack project experience",
+                        "DSA & problem-solving",
+                        "APIs & data modeling",
+                        "Studying ML & deep learning",
                      ].map((value) => (
                         <div
                            key={value}
@@ -171,25 +214,24 @@ export default function ToolkitPage() {
                   <div className="rounded-3xl border border-border bg-background p-6 text-sm text-muted-foreground">
                      <div className="font-semibold text-foreground">Build</div>
                      <p className="mt-2">
-                        Rapid prototyping with Next.js and TypeScript, then shipping
-                        production-ready experiences with polished interfaces and
-                        reliable APIs.
+                        Turning ideas into working web applications with React,
+                        Next.js, and the backend technologies I’m learning through
+                        projects.
                      </p>
                   </div>
                   <div className="rounded-3xl border border-border bg-background p-6 text-sm text-muted-foreground">
                      <div className="font-semibold text-foreground">Inspect</div>
                      <p className="mt-2">
-                        Debugging and performance work with browser devtools, logging,
-                        and incremental testing so every release is more stable than the
-                        last.
+                        Using browser tools and project testing to find issues, understand
+                        how features behave, and make improvements step by step.
                      </p>
                   </div>
                   <div className="rounded-3xl border border-border bg-background p-6 text-sm text-muted-foreground">
                      <div className="font-semibold text-foreground">Improve</div>
                      <p className="mt-2">
-                        Continuous learning through reading, building, and applying new
-                        concepts from system design, AI, and modern engineering
-                        practices.
+                        Building on my computer science fundamentals while exploring
+                        system design, AI/ML, and the engineering practices used by
+                        software teams.
                      </p>
                   </div>
                </div>
